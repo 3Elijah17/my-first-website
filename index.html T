@@ -1,234 +1,42 @@
-
 <!DOCTYPE html>
 <html>
-
 <head>
-    <title>MoneyWise | Smart Money Hub</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="MoneyWise: Learn about money, saving and budgeting.">
+    <title>MoneyWise Smart Money Hub</title>
 </head>
-
 <body>
 
-    <header>
-        <h1>💰 MONEYWISE</h1>
-        <h3>THE SMART MONEY HUB</h3>
-        <p><em>Understand money. Build your future.</em></p>
-    </header>
+    <h1>MoneyWise Smart Money Hub</h1>
+    <h2>Your Money, Your Future!</h2>
 
-    <nav>
-        <a href="#home">Home</a> |
-        <a href="#saving">Saving</a> |
-        <a href="#business">Business</a> |
-        <a href="#budget">Budget</a> |
-        <a href="#contact">Contact</a>
-    </nav>
+    <p>Welcome to MoneyWise. Learn how to save,
+    budget and manage your money wisely.</p>
 
-    <hr>
+    <h2>Smart Money Tips</h2>
 
-    <main>
+    <table border="1">
+        <tr>
+            <th>Tip</th>
+            <th>Benefit</th>
+        </tr>
+        <tr>
+            <td>Save regularly</td>
+            <td>Build your savings</td>
+        </tr>
+        <tr>
+            <td>Make a budget</td>
+            <td>Control spending</td>
+        </tr>
+        <tr>
+            <td>Avoid unnecessary spending</td>
+            <td>Keep more money</td>
+        </tr>
+    </table>
 
-        <section id="home">
+    <h2>Our Mission</h2>
+    <p>Helping people make smarter financial decisions.</p>
 
-            <h2>Welcome to MoneyWise!</h2>
-
-            <img
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=900"
-                alt="Financial information displayed on a computer screen"
-                width="100%"
-            >
-
-            <p>
-                Welcome to <strong>MoneyWise</strong>,
-                a place where we explore the world of money.
-            </p>
-
-            <p>
-                Money is more than what we spend.
-                It is also about the decisions we make.
-            </p>
-
-        </section>
-
-        <hr>
-
-        <section id="saving">
-
-            <h2>1. THE POWER OF SAVING</h2>
-
-            <img
-                src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=900"
-                alt="Calculator and financial documents"
-                width="100%"
-            >
-
-            <article>
-
-                <h3>Why should you save?</h3>
-
-                <p>
-                    <strong>Saving money</strong> helps us
-                    prepare for future needs and opportunities.
-                    Even small amounts can add up over time.
-                </p>
-
-                <h3>Five good saving habits</h3>
-
-                <ol>
-                    <li>Set a saving goal.</li>
-                    <li>Keep track of your spending.</li>
-                    <li>Avoid unnecessary purchases.</li>
-                    <li>Plan before spending.</li>
-                    <li>Be consistent.</li>
-                </ol>
-
-            </article>
-
-        </section>
-
-        <hr>
-
-        <section id="business">
-
-            <h2>2. WAYS OF MAKING MONEY</h2>
-
-            <img
-                src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=900"
-                alt="People working together on a business project"
-                width="100%"
-            >
-
-            <p>
-                There are different ways people can
-                earn money through useful skills and services.
-            </p>
-
-            <ul>
-                <li>Starting a business</li>
-                <li>Graphic design</li>
-                <li>Web development</li>
-                <li>Photography</li>
-                <li>Providing professional services</li>
-            </ul>
-
-            <article>
-
-                <h3>Why learn digital skills?</h3>
-
-                <p>
-                    Technology creates opportunities to
-                    solve problems, create products and
-                    serve people around the world.
-                </p>
-
-            </article>
-
-        </section>
-
-        <hr>
-
-        <section id="budget">
-
-            <h2>3. UNDERSTANDING A BUDGET</h2>
-
-            <img
-                src="https://images.unsplash.com/photo-1554224154-26032ffc0d07?w=900"
-                alt="Person planning finances using a calculator"
-                width="100%"
-            >
-
-            <p>
-                A budget helps you understand where
-                your money is going.
-            </p>
-
-            <h3>Example of a monthly budget</h3>
-
-            <table border="1">
-
-                <thead>
-                    <tr>
-                        <th>Item</th>
-                        <th>Amount</th>
-                    </tr>
-                </thead>
-
-                <tbody>
-
-                    <tr>
-                        <td>Food</td>
-                        <td>K500</td>
-                    </tr>
-
-                    <tr>
-                        <td>Transport</td>
-                        <td>K300</td>
-                    </tr>
-
-                    <tr>
-                        <td>Education</td>
-                        <td>K200</td>
-                    </tr>
-
-                    <tr>
-                        <td>Savings</td>
-                        <td>K200</td>
-                    </tr>
-
-                </tbody>
-
-                <tfoot>
-                    <tr>
-                        <th>Total</th>
-                        <th>K1,200</th>
-                    </tr>
-                </tfoot>
-
-            </table>
-
-            <p>
-                <em>Note: These are example figures,
-                not recommended spending amounts.</em>
-            </p>
-
-        </section>
-
-        <hr>
-
-        <section id="contact">
-
-            <h2>4. GET IN TOUCH</h2>
-
-            <p>
-                Thank you for visiting MoneyWise!
-            </p>
-
-            <p>
-                Follow our journey on Facebook.
-            </p>
-
-            <a href="https://www.facebook.com/">
-                Visit Facebook
-            </a>
-
-        </section>
-
-    </main>
-
-    <hr>
-
-    <footer>
-
-        <h2>💰 MONEYWISE</h2>
-
-        <p>Learn. Save. Grow.</p>
-
-        <p>
-            © 2026 MoneyWise.
-            All rights reserved.
-        </p>
-
-    </footer>
+    <h2>Start Today!</h2>
+    <p>Small savings today can make a big difference tomorrow.</p>
 
 </body>
 </html>
